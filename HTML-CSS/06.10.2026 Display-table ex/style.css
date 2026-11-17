@@ -1,10 +1,24 @@
 body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     background-color: wheat;
+    padding: 0;
+    margin: 0;
 }
 header{
     text-align: right;
 }
+
+footer{
+    text-align: left;
+    color: white;
+    text-align: center;
+    background-color: black;
+    padding: 10pt;
+    width: 100%;
+    height: 300px;
+    
+}
+
 
 .h{
     min-width: 30%;
@@ -14,6 +28,10 @@ header{
 .row
  {
     display: table-row;
+}
+
+.col {
+    display: table-column;
 }
 
 .tab {
@@ -26,14 +44,25 @@ header{
 .tab3 {
     background-color: lightgray;
     width: 100%;
-    height: 300pt;
-    
+    height: 300pt;    
 }
 
 .tab2{
     background-color: white;
     width: 100%;
     height: 200pt;
+}
+
+.tab5{
+    max-width: 30%;
+    float: left;
+}
+
+
+.tab6{
+    float: left;
+    background-color: black;
+    max-width: 65%;
 }
 
 .tab, .tab2, .tab3, .tab4, .tab5 , .tab6, .tab7{
@@ -54,6 +83,8 @@ header{
 }
 
 .hdiv{
+    padding: 10px;
+    padding-bottom: 0px;
     max-width: 40%;
 }
 
@@ -72,4 +103,37 @@ header{
 
 .r {
     text-align: right;
+}
+
+.logo{
+    max-width: 100px;
+    height: auto;
+}
+
+.soc-med-text{
+    padding-right: 30px;
+    padding-left: 30px;
+    float: left;
+}
+
+.soc-med-img{
+    color: white;
+    max-width: 30px;
+    height: auto;
+    float: left;
+    padding-right: 10px;
+
+}
+
+.soc-med-div{
+    display: flex;
+    justify-content: row;
+    padding-left: 50px;
+    float: left;
+}
+
+.t1logo{
+    max-width: 100px;
+    height: auto;
+    padding-right: 20px;
 }
