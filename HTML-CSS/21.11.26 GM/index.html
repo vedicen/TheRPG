@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Psevdoclasses</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+    <header>
+        <div class="pc-header-nav">
+            <input class="menu-checkbox" type="checkbox" id="menu-toggle" aria-label="Меню каталога" aria-controls="book-nav">
+
+            <div class="h">
+                <div class="logo-div">
+
+                    
+                    <img class="logo-img" src="IMG/logo.png" alt="Logo">
+                    <h1>Pseudo-lib</h1>
+                </div>
+
+                
+
+                <img class="ad" src="IMG/ad.png" alt="Реклама">
+
+                <label class="menu-toggle" for="menu-toggle" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+            </div>
+            
+
+            
+            <nav id="book-nav">
+                <ul class="nav">
+                    <li>
+                        <input class="submenu-checkbox" type="checkbox" id="toggle-classic" aria-controls="sub-menu-classic">
+                        <label class="bt" for="toggle-classic">Классическая литература</label>
+                        <ul class="sub-menu" id="sub-menu-classic">
+                            <li>Русская классика</li>
+                            <li>Аглийская классика</li>
+                            <li>Немецкая классика</li>
+                        </ul>
+                    </li>
+                   <li>
+                        <input class="submenu-checkbox" type="checkbox" id="toggle-fiction" aria-controls="sub-menu-fiction">
+                        <label class="bt" for="toggle-fiction">Фантастика</label>
+                         <ul class="sub-menu" id="sub-menu-fiction">
+                            <li>Научная фантастика</li>
+                            <li>Фэнтези</li>
+                            <li>Юмористическое фэнтези</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <input class="submenu-checkbox" type="checkbox" id="toggle-nonfiction" aria-controls="sub-menu-nonfiction">
+                        <label class="bt" for="toggle-nonfiction">Научно-популярная литература</label>
+                         <ul class="sub-menu" id="sub-menu-nonfiction">
+                            <li>Информатика</li>
+                            <li>Биология</li>
+                            <li>Физика</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <input class="submenu-checkbox" type="checkbox" id="toggle-magazines" aria-controls="sub-menu-magazines">
+                        <label class="bt" for="toggle-magazines">Журналы</label>
+                         <ul class="sub-menu" id="sub-menu-magazines">
+                            <li>Детские журналы</li>
+                            <li>Технические журналы</li>
+                            <li>IT</li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+</body>
+</html>
